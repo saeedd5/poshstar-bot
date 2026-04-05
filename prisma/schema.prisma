@@ -1,0 +1,109 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model BotConfig {
+  id              String  @id @default("1")
+  startText       String? 
+  startImage      String?
+  supportText     String? @default("📞 Contact our support team:")
+  supportBtnLabel String? @default("Chat with Admin")
+  supportUsername String? @default("YourAdminUsername")
+}
+
+model Category {
+  id          String  @id @default(uuid())
+  title       String?
+  description String?
+  image       String?
+  type        String  @default("HASH_PERFORMANCE") // HASH_PERFORMANCE or ROSIN_PERFORMANCE
+  
+  parentId    String?
+  parent      Category?  @relation("CategoryHierarchy", fields: [parentId], references: [id])
+  children    Category[] @relation("CategoryHierarchy")
+}
+
+model Tag {
+  id             String   @id @default(uuid())
+  title          String   @unique
+  type           String   @default("AROMA") // AROMA or COLLECTION
+  showInMainMenu Boolean  @default(false)
+}
+
+model Product {
+  id          String  @id @default(uuid())
+  title       String?
+  description String?
+  image       String?
+  pricingData Json?   @default("[]")
+  tagIds      Json?   @default("[]")
+  breederId   String?
+  breeder     Breeder? @relation(fields: [breederId], references: [id])
+  orders      Order[]
+}
+
+model User {
+  id         String    @id @default(uuid())
+  telegramId BigInt?   @unique
+  username   String?
+  firstName  String?
+  lastName   String?
+  phone      String?
+  createdAt  DateTime? @default(now())
+  orders     Order[]
+}
+
+// ... بقیه مدل‌ها تا میرسید به Order ...
+
+model Order {
+  id            String    @id @default(uuid())
+  userId        String?
+  user          User?     @relation(fields: [userId], references: [id])
+  
+  // فیلدهای قبلی (برای سازگاری با سفارشات قدیم نگه می‌داریم)
+  productId     String?
+  product       Product?  @relation(fields: [productId], references: [id])
+  quantity      Int?      @default(1) 
+  
+  // ✅ فیلد جدید برای ذخیره سبد خرید به صورت JSON
+  cartItems     Json?     @default("[]")
+
+  amount        Float?
+  details       String?
+  address       String?   
+  phone         String?   
+  paymentId     String?
+  paymentStatus String?   @default("pending")
+  paymentUrl    String?
+  createdAt     DateTime? @default(now())
+}
+
+
+model Media {
+  id        String    @id @default(uuid())
+  filename  String?
+  mimeType  String?
+  bucket    String?
+  size      Int?
+  key       String?
+  createdAt DateTime? @default(now())
+  updatedAt DateTime? @updatedAt
+}
+
+
+
+
+model Breeder {
+  id          String    @id @default(uuid())
+  title       String    @unique // نام Breeder (مثلاً: Farm Studio Genetics)
+  description String?   
+  image       String?   
+  
+  // رابطه یک به چند با محصولات (هر Breeder می‌تواند چند محصول داشته باشد)
+  products    Product[]
+}

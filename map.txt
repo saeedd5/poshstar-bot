@@ -1,0 +1,196 @@
+
+
+/start
+├── Welcome Message
+│
+├── 🧬 Strain Library
+│   ├── Browse by Aroma
+│   │   ├── 🍓 Fruit / Tropical
+│   │   │   ├── BOP
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   ├── Guelah Papaya
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   ├── Island Blends
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   └── Dulce de Papaya
+│   │   │   │    └── (butten web page product and small data)
+│   │   │
+│   │   ├── 🍬 Candy / Dessert
+│   │   │   ├── Strawberry Cotton Candy
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   ├── Maple Nectar
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   ├── ZZ BOP
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   └── Marang
+│   │   │   │    └── (butten web page product and small data)
+│   │   │
+│   │   ├── ⛽ Gas / Funk
+│   │   │   ├── Cosmic Garbage
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   ├── Funk MTN
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   └── Blue Lobster
+│   │   │   │    └── (butten web page product and small data)
+│   │   │
+│   │   ├── 🌸 Floral
+│   │   │   └── Fairy Fart
+│   │   │   │    └── (butten web page product and small data)
+│   │   │
+│   │   └── 🌿 Classic / Skunk
+│   │       └── Mass Super Skunk × Too Much Lime
+│   │   │   │    └── (butten web page product and small data)
+│   │
+│   ├── Browse by Extraction Performance
+│   │   ├── 🧊 Best for Live Hash
+│   │   │   ├── Guelah Papaya
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   ├── Banana Shack
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   └── Cosmic Garbage
+│   │   │   │    └── (butten web page product and small data)
+│   │   │
+│   │   ├── 💎 Best for Live Rosin
+│   │   │   ├── Neon Cube
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   ├── ZZ BOP
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   └── BOP
+│   │   │   │    └── (butten web page product and small data)
+│   │   │
+│   │   ├── ⭐ Signature / Exclusive
+│   │   │   ├── Dante Inferno
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   ├── Frozen Super Boof
+│   │   │   │    └── (butten web page product and small data)
+│   │   │   └── Blue Lobster
+│   │   │   │    └── (butten web page product and small data)
+│   │   │
+│   │   └── 🧪 Functional Line
+│   │       ├── CBG Force
+│   │   │   │    └── (butten web page product and small data)
+│   │       └── Charlotte Angel
+│   │   │   │    └── (butten web page product and small data)
+│   │
+│   ├── Browse by Breeder
+│   │   ├── Farm Studio Genetics
+│   │   │   ├── BOP
+│   │   │   ├── Guelah Papaya
+│   │   │   ├── Roasted Lemons
+│   │   │   ├── Cosmic Garbage
+│   │   │   ├── Neon Cube
+│   │   │   ├── PBQ
+│   │   │   ├── Banana Shack
+│   │   │   ├── ZZ BOP
+│   │   │   ├── Marang
+│   │   │   ├── Fairy Fart
+│   │   │   ├── Mass Super Skunk × Too Much Lime
+│   │   │   └── JOMO Original
+│   │   │
+│   │   ├── Bloom Seed Co
+│   │   │   ├── The Fizz
+│   │   │   ├── Island Blends
+│   │   │   ├── Strawberry Cotton Candy
+│   │   │   ├── Dulce de Papaya
+│   │   │   ├── Pomelo Punch
+│   │   │   ├── Maple Nectar
+│   │   │   └── Funk MTN
+│   │   │
+│   │   ├── Compound Genetics
+│   │   │   └── Crystal Chalice
+│   │   │
+│   │   └── Signature Exclusive
+│   │       ├── Dante Inferno
+│   │       ├── Frozen Super Boof
+│   │       └── Blue Lobster
+│   │
+│   └── (Strain Info)
+│       ├── 🧊 View Live Hash Formats
+│       │   ├── 45–72µ
+│       │   ├── 73–159µ
+│       │   └── 90–120µ
+│       │
+│       ├── 💎 View Rosin Formats
+│       │   ├── 25µ (select wash)
+│       │   ├── 15µ (select wash)
+│       │   └── 5µ (select wash)
+│       │
+│       ├── 🔎 Verify Batch
+│
+│
+├── 🧊Live Hash
+│   │   ├── 45–72µ
+│   │   │   ├── (List of strains available in this micron)
+│   │   │   └── (List strains → Product Page)
+│   │   │
+│   │   ├── 73–159µ
+│   │   │   ├── (List of strains)
+│   │   │   └── (List strains → Product Page)
+│   │   │
+│   │   └── 90–120µ
+│   │       ├── (List of strains)
+│   │       └── (List strains → Product Page)
+│   │
+│───💎Live Rosin
+│       ├── t
+│       │   ├── From 45–7225µ Refinemenµ Wash
+│       │   │   └── (List strains → Product Page)
+│       │   ├── From 73–159µ Wash
+│       │   │   └── (List strains → Product Page)
+│       │   └── From 90–120µ Wash
+│       │       └── (List strains → Product Page)
+│       │
+│       ├── 15µ Refinement
+│       │   ├── From 45–72µ Wash
+│       │   │   └── (List strains → Product Page)
+│       │   ├── From 73–159µ Wash
+│       │   │   └── (List strains → Product Page)
+│       │   └── From 90–120µ Wash
+│       │       └── (List strains → Product Page)
+│       │
+│       └── 5µ Ultra-Refined
+│           ├── From 73–159µ Wash
+│           │   └── (List strains → Product Page)
+│           └── From 90–120µ Wash
+│               └── (List strains → Product Page)
+│
+├── 🔎 Batch & COA Verification
+│   ├── (Enter Batch ID check database)
+│
+│
+└── 📩 Contact Support
+
+
+
+
+
+
+
+
+
+Catalog Strain
+PSL-01 BOP
+PSL-02 Guelah Papaya
+PSL-03 Roasted Lemons
+PSL-04 Cosmic Garbage
+PSL-05 Neon Cube
+PSL-06 PBQ
+PSL-07 Banana Shack
+PSL-08 ZZ BOP
+PSL-09 Marang
+PSL-10 Fairy Fart
+PSL-11 JOMO Original
+PSL-12 Mass Super Skunk × Too Much Lime
+PSL-13 The Fizz
+PSL-14 Island Blends
+PSL-15 Strawberry Cotton Candy
+PSL-16 Dulce de Papaya
+PSL-17 Pomelo Punch
+PSL-18 Maple Nectar
+PSL-19 Funk MTN
+PSL-20 Cristal Chalice
+PSL-21 Private Reserve
+PSL-22 Dante Inferno
+PSL-23 Frozen Super Boof
+PSL-24 Blue Lobster
+PSL-25 Charlotte Angel
